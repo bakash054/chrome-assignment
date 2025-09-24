@@ -1,0 +1,108 @@
+        .mainContainer {
+          min-height: 100vh;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          font-family: 'Google Sans', sans-serif;
+          background-color: #fcebc7;
+          padding: 0;
+          margin: 0;
+       }
+
+        .contentSection {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 60%;
+          max-width: 800px;
+          padding: 4rem 1rem 2rem;
+          
+        }
+
+        .leftContent {
+          flex: 1;
+        }
+
+        .subheading {
+          color: #5f6368;
+          font-size: 0.8rem;
+          font-weight: 600;
+          letter-spacing: 0.1em;
+          text-transform: uppercase;
+        }
+
+        .heading {
+          font-size: 4rem;
+          font-weight: 600;
+          line-height: 1.1;
+          color: #1a1a1a;
+          margin: 1rem 0;
+        }
+
+        .rightContent {
+          flex: 1;
+        }
+
+        .description {
+          font-size: 1.1rem;
+          line-height: 1.6;
+          color: #555555;
+          margin-bottom: 2rem;
+        }
+
+        .exploreLink {
+          color: #1a73e8;
+          text-decoration: none;
+          font-weight: 500;
+          font-size: 1rem;
+          display: inline-flex;
+          align-items: center;
+          gap: 0.5rem;
+        }
+        .exploreLink:hover {
+          text-decoration: underline;
+        }
+
+        .animationSection {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+          align-items: flex-end;
+          overflow: hidden;
+          position: relative;
+        }
+
+        .aiSvgContainer {
+          position: relative;
+          width: 100%;
+          max-width: 1200px;
+          height: auto;
+        }
+
+        .aiSvgContainer svg {
+          width: 100%;
+          height: 100%;
+          display: block;
+        }
+
+        .logoPiece {
+            animation: splitAndRotate 6s ease-in-out infinite;
+            transform-origin: center;
+          }
+
+          .bluePiece {
+            animation-delay: 0s;
+          }
+
+          .redPiece {
+            animation-delay: 0.1s;
+          }
+
+          .yellowPiece {
+            animation-delay: 0.2s;
+          }
+
+          .greenPiece {
+            animation-delay: 0.3s;
+          }

@@ -1,0 +1,72 @@
+.downloadSection {
+  text-align: center;
+  margin: 32px auto;
+  max-width: 600px;
+}
+
+.downloadButton {
+  display: inline-flex;
+  align-items: center;
+  background: #1a73e8;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 500;
+  padding: 18px 48px;
+  border-radius: 32px;
+  text-decoration: none;
+  margin-bottom: 24px;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+.downloadButton:hover {
+  background: #1765c1;
+}
+
+.downloadIcon {
+  font-size: 1.5rem;
+  margin-right: 12px;
+}
+
+.updateTitle {
+  color: #1a73e8;
+  font-size: 1.2rem;
+  margin: 16px 0 8px 0;
+}
+
+.osInfo {
+  color: #444;
+  margin-bottom: 18px;
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-bottom: 18px;
+  gap: 8px;
+}
+
+.checkboxRow input[type="checkbox"] {
+  accent-color: #1a73e8;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+}
+
+.checkboxRow label {
+  font-size: 1rem;
+  color: #222;
+  text-align: left;
+}
+
+.terms {
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 12px;
+}
+
+.terms a {
+  color: #1a73e8;
+  text-decoration: underline;
+}

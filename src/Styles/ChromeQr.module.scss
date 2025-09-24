@@ -1,0 +1,63 @@
+.qrSticky {
+  position: fixed;
+  top: 30%;
+  right: 0;
+  z-index: 100;
+  background: #fff;
+  border-radius: 24px 0 0 24px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  transition: width 0.3s, box-shadow 0.3s;
+  width: 48px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.qrSticky.open {
+  width: 260px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+}
+
+.qrToggle {
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0 12px;
+  font-size: 2rem;
+  color: #1976d2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.arrow {
+  transition: transform 0.2s;
+}
+
+.qrCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 8px;
+  animation: fadeIn 0.3s;
+}
+
+.qrImg {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 8px;
+}
+
+.qrText {
+  font-size: 1rem;
+  color: #222;
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(20px);}
+  to { opacity: 1; transform: translateX(0);}
+}

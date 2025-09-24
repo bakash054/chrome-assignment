@@ -1,0 +1,80 @@
+.navbar {
+  width: fit-content;
+  max-width: 98vw;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  border-radius: 32px;
+  padding: 8px 24px;
+  margin: 24px auto 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 100;
+  transition: box-shadow 0.2s;
+}
+
+.fixed {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+}
+
+.navLinks {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navLinks li {
+  display: flex;
+  align-items: center;
+}
+
+.navLinks a {
+  font-size: 1.15rem;
+  color: #222;
+  text-decoration: none;
+  padding: 8px 22px;
+  border-radius: 24px;
+  transition: background 0.2s, color 0.2s;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navLinks .active,
+.navLinks a:hover {
+  background: #e3eefd;
+  color: #1976d2;
+}
+
+.updatesIcon {
+  display: flex;
+  align-items: center;
+  margin-right: 4px;
+}
+
+.downloadBtn {
+  background: #1976d2;
+  color: #fff !important;
+  font-weight: 500;
+  padding: 8px 28px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 8px rgba(26,115,232,0.08);
+  border: none;
+}
+
+.downloadIcon {
+  font-size: 1.2rem;
+}

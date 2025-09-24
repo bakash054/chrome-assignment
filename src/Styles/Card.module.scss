@@ -1,0 +1,22 @@
+.card {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 6px 22px rgba(16,24,40,0.06);
+  cursor: pointer;
+  user-select: none;
+}
+
+.content {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;   
+  display: block;
+  transition: opacity 0.35s ease;
+}

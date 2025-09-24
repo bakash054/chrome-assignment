@@ -1,0 +1,142 @@
+.footer {
+background: #f7f9fa;
+  width: 100vw;         // Full viewport width
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;   // Center the footer for 100vw
+  margin-right: -50vw;
+  padding: 48px 0 0 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 1rem;
+  color: #222;
+}
+
+.socialRow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto 16px auto;
+  font-size: 1.1rem;
+}
+
+.followUs {
+  font-weight: 500;
+  margin-right: 12px;
+  font-size: 0.9rem;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 24px;
+}
+
+.divider {
+  border: none;
+  border-top: 1.5px solid #e0e0e0;
+  margin: 24px 0;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.linksGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto 32px auto;
+}
+
+.linkColumn {
+  min-width: 160px;
+}
+
+.columnTitle {
+  font-weight: 600;
+  margin-bottom: 16px;
+  font-size: 0.8rem;
+}
+
+.linkColumn ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.linkColumn li {
+  margin-bottom: 12px;
+}
+
+.linkColumn a {
+  color: #222;
+  text-decoration: none;
+  font-size: 0.7rem;
+  position: relative;
+  transition: color 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.linkColumn a:hover {
+  color: #1976d2;
+}
+
+.externalIcon {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 32px auto 0 auto;
+  padding-bottom: 32px;
+  font-size: 0.7rem;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.googleLogo {
+  font-family: 'Product Sans', Arial, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: #5f6368;
+  margin-right: 24px;
+}
+
+.bottomLinks {
+  display: flex;
+  gap: 24px;
+}
+
+.bottomLinks a {
+  color: #222;
+  text-decoration: none;
+  font-size: 0.8rem;
+  transition: color 0.2s;
+}
+
+.bottomLinks a:hover {
+  color: #1976d2;
+}
+
+.bottomRight {
+  display: flex;
+  gap: 24px;
+  color: #757575;
+  font-size: 0.8rem;
+  align-items: center;
+}
+
+.helpIcon {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 4px;
+}
