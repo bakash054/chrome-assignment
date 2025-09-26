@@ -1,5 +1,5 @@
 import React, { useRef, useEffect } from 'react';
-import styles from '../styles/ChromeGallery.module.scss';
+import styles from '../styles/chromeGallery.module.scss';
 
 import img1 from '../assets/chrome-gallery-1.webp';
 import img2 from '../assets/chrome-gallery-2.webp';

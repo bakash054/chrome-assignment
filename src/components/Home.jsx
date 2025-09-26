@@ -1,10 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import styles from '../styles/Hero.module.scss';
 import { gsap } from 'gsap';
-import ChromeLogo  from '../assets/chrome-logo.svg'; // You would add this SVG
-import DownloadChrome from './DownloadChrome';
-import Updates from './Updates';
-import ChromeStickyNavbar from './ChromeStickyNavbar';
+import ChromeLogo  from '../assets/chrome-logo.svg';
 
 function Hero() {
   const heroRef = useRef(null);
